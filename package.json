@@ -1,0 +1,9 @@
+{
+  "name": "12",
+  "private": true,
+  "version": "1.0.1",
+  "description": "1212",
+  "main": "server.ts",
+  "bin": {
+    "azem-claw": "b32"
+  },
