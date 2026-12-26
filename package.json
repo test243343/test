@@ -1,9 +1,10 @@
 {
-  "name": "12",
-  "private": true,
+  "name": "a23",
   "version": "1.0.1",
-  "description": "1212",
-  "main": "server.ts",
-  "bin": {
-    "azem-claw": "b32"
+  "description": "23",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
   },
+  "dependencies": {}
+}
